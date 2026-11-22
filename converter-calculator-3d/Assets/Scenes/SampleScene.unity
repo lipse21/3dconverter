@@ -584,6 +584,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7253384313359195633, guid: 231187685d8c80b45b0ce1e8035d7955, type: 3}
+      propertyPath: _speed
+      value: 2.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7253384313359195633, guid: 231187685d8c80b45b0ce1e8035d7955, type: 3}
       propertyPath: _cursor
       value: 
       objectReference: {fileID: 1154965876}
@@ -591,6 +595,10 @@ PrefabInstance:
       propertyPath: _cursor
       value: 
       objectReference: {fileID: 1154965876}
+    - target: {fileID: 8193225904498961730, guid: 231187685d8c80b45b0ce1e8035d7955, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -604,6 +612,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2692089350290967235, guid: ca07bc74c8704c0478fe767d9479173a, type: 3}
+      propertyPath: m_text
+      value: Ciear
+      objectReference: {fileID: 0}
     - target: {fileID: 6290157347640615891, guid: ca07bc74c8704c0478fe767d9479173a, type: 3}
       propertyPath: m_Name
       value: 'ATM '
